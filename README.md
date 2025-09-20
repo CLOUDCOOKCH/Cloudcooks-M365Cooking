@@ -37,7 +37,7 @@ Before you start cooking:
 1. **Clone the repo**
 
    ```powershell
-   git clone https://github.com/<yourusername>/Cloudcooks-M365Cooking.git
+   git clone https://github.com/CLOUDCOOKCH/Cloudcooks-M365Cooking.git
    ```
 2. **Navigate to the recipe you need**
 3. **Read the ingredients** (parameters, permissions, and notes in the script header)
